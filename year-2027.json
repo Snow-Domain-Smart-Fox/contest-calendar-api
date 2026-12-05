@@ -1,0 +1,33 @@
+{
+  "year": 2027,
+  "generated_at": "2026-12-05T12:10:11.428Z",
+  "total": 3,
+  "by_source": {
+    "luogu": 0,
+    "atcoder": 3,
+    "codeforces": 0
+  },
+  "contests": [
+    {
+      "title": "AtCoder Grand Contest 083",
+      "start": "2027-01-24T20:00:00.000Z",
+      "end": "2027-01-24T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2027-01-17T20:00:00.000Z",
+      "end": "2027-01-17T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Beginner Contest 491",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    }
+  ]
+}

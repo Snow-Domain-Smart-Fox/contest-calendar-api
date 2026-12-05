@@ -1,0 +1,217 @@
+{
+  "page": 1,
+  "total_pages": 5,
+  "total_contests": 42,
+  "contests": [
+    {
+      "title": "【LGR-320-Div.3】洛谷基础赛 #43 & Kobe OI Round Ⅰ",
+      "start": "2026-12-06T14:00:00.000Z",
+      "end": "2026-12-06T17:30:00.000Z",
+      "duration": 12600,
+      "id": 368856,
+      "luoguId": 368856,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-318-Div.2】洛谷 12 月月赛 I & b0x_OI Round 1",
+      "start": "2026-12-05T14:00:00.000Z",
+      "end": "2026-12-05T18:00:00.000Z",
+      "duration": 14400,
+      "id": 362596,
+      "luoguId": 362596,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 5,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "NOIP.zip",
+      "start": "2026-11-29T22:15:00.000Z",
+      "end": "2026-12-05T20:00:00.000Z",
+      "duration": 510300,
+      "id": 376966,
+      "luoguId": 376966,
+      "method": 4,
+      "visibility": 4,
+      "invitationCodeType": 1,
+      "rated": 0,
+      "squad": false,
+      "problemCount": 3,
+      "host": {
+        "id": 8457,
+        "name": "chen_zhe",
+        "isTeam": false,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "NOIP 2026 自测（民间数据）",
+      "start": "2026-11-28T13:30:00.000Z",
+      "end": "2026-12-05T13:30:00.000Z",
+      "duration": 604800,
+      "id": 376524,
+      "luoguId": 376524,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 0,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-323-Div.4】洛谷入门赛 #54",
+      "start": "2026-11-27T19:00:00.000Z",
+      "end": "2026-11-27T21:00:00.000Z",
+      "duration": 7200,
+      "id": 373991,
+      "luoguId": 373991,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 6,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "COCI 2026/2027 #2 Unofficial Mirror",
+      "start": "2026-11-27T14:00:00.000Z",
+      "end": "2026-11-27T17:00:00.000Z",
+      "duration": 10800,
+      "id": 375975,
+      "luoguId": 375975,
+      "method": 4,
+      "visibility": 11,
+      "invitationCodeType": 1,
+      "rated": 0,
+      "squad": false,
+      "problemCount": 5,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "[CCPC 2026 长春站] CCPC 2026 长春站重现赛",
+      "start": "2026-11-26T13:00:00.000Z",
+      "end": "2026-11-26T18:00:00.000Z",
+      "duration": 18000,
+      "id": 372200,
+      "luoguId": 372200,
+      "method": 2,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": true,
+      "problemCount": 13,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "[CPOI] Round 1",
+      "start": "2026-11-22T14:00:00.000Z",
+      "end": "2026-11-22T18:00:00.000Z",
+      "duration": 14400,
+      "id": 321119,
+      "luoguId": 321119,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 112391,
+        "name": "[CPOI]",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "LXQ OI Round 2 && 胡桃杯 Round 1",
+      "start": "2026-11-22T08:00:00.000Z",
+      "end": "2026-11-22T12:30:00.000Z",
+      "duration": 16200,
+      "id": 372048,
+      "luoguId": 372048,
+      "method": 1,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 140248,
+        "name": "LXQOI",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-317-Div.2】洛谷 11 月月赛 II & P.A.TASKS S1",
+      "start": "2026-11-21T14:00:00.000Z",
+      "end": "2026-11-21T19:00:00.000Z",
+      "duration": 18000,
+      "id": 365827,
+      "luoguId": 365827,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 0,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    }
+  ]
+}
