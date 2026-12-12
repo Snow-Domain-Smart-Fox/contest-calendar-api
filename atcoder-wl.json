@@ -1,0 +1,72 @@
+{
+  "site": "atcoder",
+  "type": "waiting_list",
+  "description": "Contests starting after 7 days within 62 days window",
+  "generated_at": "2026-12-12T12:01:11.783Z",
+  "total_contests": 9,
+  "contests": [
+    {
+      "title": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
+      "start": "2026-12-20T20:00:00.000Z",
+      "end": "2026-12-20T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Heuristic Contest 076",
+      "start": "2026-12-26T14:00:00.000Z",
+      "end": "2026-12-26T18:00:00.000Z",
+      "duration": 14400,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+      "start": "2026-12-26T20:00:00.000Z",
+      "end": "2026-12-26T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 081",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Beginner Contest 491",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "ALGO ARTIS Programming Contest 2027 JanuaryAtCoder Regular Contest-- 235",
+      "start": "2027-01-10T20:00:00.000Z",
+      "end": "2027-01-10T22:00:00.000Z",
+      "duration": 7200,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2027-01-17T20:00:00.000Z",
+      "end": "2027-01-17T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 083",
+      "start": "2027-01-24T20:00:00.000Z",
+      "end": "2027-01-24T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    }
+  ]
+}

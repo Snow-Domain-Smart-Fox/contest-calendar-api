@@ -1,0 +1,156 @@
+{
+  "site": "all",
+  "type": "waiting_list",
+  "description": "Contests starting after 7 days within 62 days window",
+  "generated_at": "2026-12-12T12:01:11.789Z",
+  "total_contests": 13,
+  "contests": [
+    {
+      "title": "2026 年 WHFPC 武汉地区联合新生赛（重现赛）",
+      "start": "2026-12-19T13:00:00.000Z",
+      "end": "2026-12-19T18:00:00.000Z",
+      "duration": 18000,
+      "id": 376336,
+      "luoguId": 376336,
+      "method": 2,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": false,
+      "problemCount": 0,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-319-Div.2】洛谷 12 月月赛 III & CZOI Round 9",
+      "start": "2026-12-20T14:00:00.000Z",
+      "end": "2026-12-20T18:00:00.000Z",
+      "duration": 14400,
+      "id": 294730,
+      "luoguId": 294730,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "UNIQUE VISION Programming Contest 2026 (ChristmasAtCoder Beginner Contest 489)",
+      "start": "2026-12-20T20:00:00.000Z",
+      "end": "2026-12-20T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "Aboi Round 4 / 1225 欢乐赛！",
+      "start": "2026-12-25T17:00:00.000Z",
+      "end": "2026-12-27T14:00:00.000Z",
+      "duration": 162000,
+      "id": 377095,
+      "luoguId": 377095,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": true,
+      "problemCount": 15,
+      "host": {
+        "id": 137212,
+        "name": "『Aboi』",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "AtCoder Heuristic Contest 076",
+      "start": "2026-12-26T14:00:00.000Z",
+      "end": "2026-12-26T18:00:00.000Z",
+      "duration": 14400,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+      "start": "2026-12-26T20:00:00.000Z",
+      "end": "2026-12-26T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 081",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "Math×Girl³ Goodbye 2026!",
+      "start": "2026-12-31T12:00:00.000Z",
+      "end": "2027-01-05T22:00:00.000Z",
+      "duration": 468000,
+      "id": 363450,
+      "luoguId": 363450,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": true,
+      "problemCount": 26,
+      "host": {
+        "id": 125531,
+        "name": "「魔女の理」出题组",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "AtCoder Beginner Contest 491",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "ALGO ARTIS Programming Contest 2027 JanuaryAtCoder Regular Contest-- 235",
+      "start": "2027-01-10T20:00:00.000Z",
+      "end": "2027-01-10T22:00:00.000Z",
+      "duration": 7200,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2027-01-17T20:00:00.000Z",
+      "end": "2027-01-17T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 083",
+      "start": "2027-01-24T20:00:00.000Z",
+      "end": "2027-01-24T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    }
+  ]
+}
