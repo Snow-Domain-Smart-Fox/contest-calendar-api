@@ -1,0 +1,65 @@
+{
+  "site": "atcoder",
+  "type": "waiting_list",
+  "description": "Contests starting after 7 days within 62 days window",
+  "generated_at": "2026-12-19T23:45:20.134Z",
+  "total_contests": 8,
+  "contests": [
+    {
+      "title": "AtCoder Grand Contest 081",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Beginner Contest 491",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+      "start": "2027-01-09T20:00:00.000Z",
+      "end": "2027-01-09T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "ALGO ARTIS Programming Contest 2027 JanuaryAtCoder Regular Contest-- 235",
+      "start": "2027-01-10T20:00:00.000Z",
+      "end": "2027-01-10T22:00:00.000Z",
+      "duration": 7200,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2027-01-17T20:00:00.000Z",
+      "end": "2027-01-17T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 083",
+      "start": "2027-01-24T20:00:00.000Z",
+      "end": "2027-01-24T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    }
+  ]
+}

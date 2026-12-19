@@ -1,0 +1,33 @@
+{
+  "type": "year_index",
+  "generated_at": "2026-12-19T23:45:20.144Z",
+  "years": [
+    {
+      "year": 2027,
+      "total": 15,
+      "by_source": {
+        "luogu": 6,
+        "atcoder": 7,
+        "codeforces": 2
+      }
+    },
+    {
+      "year": 2026,
+      "total": 474,
+      "by_source": {
+        "luogu": 221,
+        "atcoder": 134,
+        "codeforces": 119
+      }
+    },
+    {
+      "year": 2025,
+      "total": 416,
+      "by_source": {
+        "luogu": 243,
+        "atcoder": 50,
+        "codeforces": 123
+      }
+    }
+  ]
+}

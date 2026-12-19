@@ -1,0 +1,281 @@
+{
+  "site": "all",
+  "type": "waiting_list",
+  "description": "Contests starting after 7 days within 62 days window",
+  "generated_at": "2026-12-19T23:45:20.138Z",
+  "total_contests": 20,
+  "contests": [
+    {
+      "title": "【LGR-324-Div.2】洛谷 12 月月赛 IV & AOI Round 1",
+      "start": "2026-12-27T14:00:00.000Z",
+      "end": "2026-12-27T18:00:00.000Z",
+      "duration": 14400,
+      "id": 380424,
+      "luoguId": 380424,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-324-Div.1】洛谷 12 月月赛 IV & AOI Round 1",
+      "start": "2026-12-27T14:00:00.000Z",
+      "end": "2026-12-27T18:00:00.000Z",
+      "duration": 14400,
+      "id": 150897,
+      "luoguId": 150897,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "AtCoder Grand Contest 081",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2026-12-27T20:00:00.000Z",
+      "end": "2026-12-27T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "Good Bye 2026",
+      "start": "2026-12-29T22:35:00.000Z",
+      "end": "2026-12-30T01:35:00.000Z",
+      "duration": 10800,
+      "id": 2301,
+      "type": "CF",
+      "source": "codeforces"
+    },
+    {
+      "title": "Math×Girl³ Goodbye 2026!",
+      "start": "2026-12-31T12:00:00.000Z",
+      "end": "2027-01-05T22:00:00.000Z",
+      "duration": 468000,
+      "id": 363450,
+      "luoguId": 363450,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": true,
+      "problemCount": 26,
+      "host": {
+        "id": 125531,
+        "name": "「魔女の理」出题组",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "ケロシ生誕祭 2027",
+      "start": "2027-01-01T08:00:00.000Z",
+      "end": "2027-01-04T20:00:00.000Z",
+      "duration": 302400,
+      "id": 358657,
+      "luoguId": 358657,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 0,
+      "squad": true,
+      "problemCount": 26,
+      "host": {
+        "id": 103024,
+        "name": "ケロシの神秘屋",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-322-Div.2】洛谷 1 月月赛 I & WAOI R14",
+      "start": "2027-01-02T14:00:00.000Z",
+      "end": "2027-01-02T18:00:00.000Z",
+      "duration": 14400,
+      "id": 381039,
+      "luoguId": 381039,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-322-Div.1】洛谷 1 月月赛 I & WAOI R14",
+      "start": "2027-01-02T14:00:00.000Z",
+      "end": "2027-01-02T19:00:00.000Z",
+      "duration": 18000,
+      "id": 319868,
+      "luoguId": 319868,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "AtCoder Beginner Contest 491",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
+      "start": "2027-01-02T20:00:00.000Z",
+      "end": "2027-01-02T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "Hello 2027",
+      "start": "2027-01-05T22:35:00.000Z",
+      "end": "2027-01-06T01:35:00.000Z",
+      "duration": 10800,
+      "id": 2306,
+      "type": "CF",
+      "source": "codeforces"
+    },
+    {
+      "title": "Codeforces Round (Div. 2)",
+      "start": "2027-01-07T22:35:00.000Z",
+      "end": "2027-01-08T00:35:00.000Z",
+      "duration": 7200,
+      "id": 2307,
+      "type": "CF",
+      "source": "codeforces"
+    },
+    {
+      "title": "【LGR-325-Div.2】洛谷 1 月月赛 II &「LAOI」Round 7",
+      "start": "2027-01-09T14:00:00.000Z",
+      "end": "2027-01-09T18:00:00.000Z",
+      "duration": 14400,
+      "id": 380132,
+      "luoguId": 380132,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-325-Div.1】洛谷 1 月月赛 II &「LAOI」Round 7",
+      "start": "2027-01-09T14:00:00.000Z",
+      "end": "2027-01-09T18:00:00.000Z",
+      "duration": 14400,
+      "id": 242442,
+      "luoguId": 242442,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+      "start": "2027-01-09T20:00:00.000Z",
+      "end": "2027-01-09T21:40:00.000Z",
+      "duration": 6000,
+      "source": "atcoder"
+    },
+    {
+      "title": "ALGO ARTIS Programming Contest 2027 JanuaryAtCoder Regular Contest-- 235",
+      "start": "2027-01-10T20:00:00.000Z",
+      "end": "2027-01-10T22:00:00.000Z",
+      "duration": 7200,
+      "source": "atcoder"
+    },
+    {
+      "title": "『Cyrene OI』Round 1",
+      "start": "2027-01-17T14:00:00.000Z",
+      "end": "2027-01-17T18:30:00.000Z",
+      "duration": 16200,
+      "id": 336953,
+      "luoguId": 336953,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 5,
+      "host": {
+        "id": 130887,
+        "name": "Cyrene OI 出题组",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "AtCoder Grand Contest 082",
+      "start": "2027-01-17T20:00:00.000Z",
+      "end": "2027-01-17T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    },
+    {
+      "title": "AtCoder Grand Contest 083",
+      "start": "2027-01-24T20:00:00.000Z",
+      "end": "2027-01-24T23:00:00.000Z",
+      "duration": 10800,
+      "source": "atcoder"
+    }
+  ]
+}
