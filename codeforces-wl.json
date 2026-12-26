@@ -1,0 +1,27 @@
+{
+  "site": "codeforces",
+  "type": "waiting_list",
+  "description": "Contests starting after 7 days within 62 days window",
+  "generated_at": "2026-12-27T00:48:47.085Z",
+  "total_contests": 2,
+  "contests": [
+    {
+      "title": "Hello 2027",
+      "start": "2027-01-05T22:35:00.000Z",
+      "end": "2027-01-06T01:35:00.000Z",
+      "duration": 10800,
+      "id": 2306,
+      "type": "CF",
+      "source": "codeforces"
+    },
+    {
+      "title": "Codeforces Round (Div. 2)",
+      "start": "2027-01-07T22:35:00.000Z",
+      "end": "2027-01-08T00:35:00.000Z",
+      "duration": 7200,
+      "id": 2307,
+      "type": "CF",
+      "source": "codeforces"
+    }
+  ]
+}
