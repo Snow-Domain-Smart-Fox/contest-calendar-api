@@ -1,0 +1,217 @@
+{
+  "page": 2,
+  "total_pages": 5,
+  "total_contests": 43,
+  "contests": [
+    {
+      "title": "Math×Girl³ Goodbye 2026!",
+      "start": "2026-12-31T12:00:00.000Z",
+      "end": "2027-01-05T22:00:00.000Z",
+      "duration": 468000,
+      "id": 363450,
+      "luoguId": 363450,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": true,
+      "problemCount": 26,
+      "host": {
+        "id": 125531,
+        "name": "「魔女の理」出题组",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-324-Div.2】洛谷 12 月月赛 IV & AOI Round 1",
+      "start": "2026-12-27T14:00:00.000Z",
+      "end": "2026-12-27T18:00:00.000Z",
+      "duration": 14400,
+      "id": 380424,
+      "luoguId": 380424,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-324-Div.1】洛谷 12 月月赛 IV & AOI Round 1",
+      "start": "2026-12-27T14:00:00.000Z",
+      "end": "2026-12-27T18:00:00.000Z",
+      "duration": 14400,
+      "id": 150897,
+      "luoguId": 150897,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "「MROI」Round 2",
+      "start": "2026-12-26T14:30:00.000Z",
+      "end": "2026-12-26T18:30:00.000Z",
+      "duration": 14400,
+      "id": 344674,
+      "luoguId": 344674,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 6,
+      "host": {
+        "id": 124077,
+        "name": "「MROI」",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "2026 年中山大学程序设计竞赛（SYSUPC 2026）同步赛",
+      "start": "2026-12-26T10:00:00.000Z",
+      "end": "2026-12-26T15:00:00.000Z",
+      "duration": 18000,
+      "id": 378886,
+      "luoguId": 378886,
+      "method": 2,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": true,
+      "problemCount": 14,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "Aboi Round 4 / 1225 欢乐赛！",
+      "start": "2026-12-25T17:00:00.000Z",
+      "end": "2026-12-27T14:00:00.000Z",
+      "duration": 162000,
+      "id": 377095,
+      "luoguId": 377095,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": true,
+      "problemCount": 15,
+      "host": {
+        "id": 137212,
+        "name": "『Aboi』",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【咕值赛】想获得红名作为圣诞礼物吗？",
+      "start": "2026-12-24T14:00:00.000Z",
+      "end": "2026-12-24T18:00:00.000Z",
+      "duration": 14400,
+      "id": 376318,
+      "luoguId": 376318,
+      "method": 4,
+      "visibility": 4,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 188950,
+        "name": "kei",
+        "isTeam": false,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-327-Div.4】洛谷入门赛 #55",
+      "start": "2026-12-20T19:00:00.000Z",
+      "end": "2026-12-20T21:00:00.000Z",
+      "duration": 7200,
+      "id": 379520,
+      "luoguId": 379520,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 6,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-319-Div.2】洛谷 12 月月赛 III & CZOI Round 9",
+      "start": "2026-12-20T14:00:00.000Z",
+      "end": "2026-12-20T18:00:00.000Z",
+      "duration": 14400,
+      "id": 294730,
+      "luoguId": 294730,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "2026 年 WHFPC 武汉地区联合新生赛（重现赛）",
+      "start": "2026-12-19T13:00:00.000Z",
+      "end": "2026-12-19T18:00:00.000Z",
+      "duration": 18000,
+      "id": 376336,
+      "luoguId": 376336,
+      "method": 2,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": false,
+      "problemCount": 0,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    }
+  ]
+}

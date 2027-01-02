@@ -1,0 +1,217 @@
+{
+  "page": 1,
+  "total_pages": 5,
+  "total_contests": 43,
+  "contests": [
+    {
+      "title": "【LGR-325-Div.2】洛谷 1 月月赛 II &「LAOI」Round 7",
+      "start": "2027-01-09T14:00:00.000Z",
+      "end": "2027-01-09T18:00:00.000Z",
+      "duration": 14400,
+      "id": 380132,
+      "luoguId": 380132,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-325-Div.1】洛谷 1 月月赛 II &「LAOI」Round 7",
+      "start": "2027-01-09T14:00:00.000Z",
+      "end": "2027-01-09T18:00:00.000Z",
+      "duration": 14400,
+      "id": 242442,
+      "luoguId": 242442,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "中国矿业大学(北京)第十一届程序设计公开赛重现赛",
+      "start": "2027-01-03T13:00:00.000Z",
+      "end": "2027-01-03T17:00:00.000Z",
+      "duration": 14400,
+      "id": 379130,
+      "luoguId": 379130,
+      "method": 2,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 1,
+      "squad": false,
+      "problemCount": 12,
+      "host": {
+        "id": 142885,
+        "name": "CUMTB ACM Team",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "『ANIME』Round 3",
+      "start": "2027-01-03T08:00:00.000Z",
+      "end": "2027-01-03T13:00:00.000Z",
+      "duration": 18000,
+      "id": 380213,
+      "luoguId": 380213,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 3,
+      "host": {
+        "id": 94710,
+        "name": "ANIME",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "lkrqwq's Birthday Round",
+      "start": "2027-01-03T08:00:00.000Z",
+      "end": "2027-01-03T16:00:00.000Z",
+      "duration": 28800,
+      "id": 381529,
+      "luoguId": 381529,
+      "method": 4,
+      "visibility": 4,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 764666,
+        "name": "lkrqwq",
+        "isTeam": false,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-322-Div.2】洛谷 1 月月赛 I & WAOI R14",
+      "start": "2027-01-02T14:00:00.000Z",
+      "end": "2027-01-02T18:00:00.000Z",
+      "duration": 14400,
+      "id": 381039,
+      "luoguId": 381039,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-322-Div.1】洛谷 1 月月赛 I & WAOI R14",
+      "start": "2027-01-02T14:00:00.000Z",
+      "end": "2027-01-02T19:00:00.000Z",
+      "duration": 18000,
+      "id": 319868,
+      "luoguId": 319868,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 4,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "「DBOI」Round 9：Happy 18th Birthday, Shunpower!",
+      "start": "2027-01-01T18:30:00.000Z",
+      "end": "2027-01-01T21:00:00.000Z",
+      "duration": 9000,
+      "id": 376386,
+      "luoguId": 376386,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 0,
+      "squad": false,
+      "problemCount": 7,
+      "host": {
+        "id": 111217,
+        "name": "DBOI 分团",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "ケロシ生誕祭 2027",
+      "start": "2027-01-01T08:00:00.000Z",
+      "end": "2027-01-04T20:00:00.000Z",
+      "duration": 302400,
+      "id": 358657,
+      "luoguId": 358657,
+      "method": 4,
+      "visibility": 2,
+      "invitationCodeType": 1,
+      "rated": 0,
+      "squad": true,
+      "problemCount": 26,
+      "host": {
+        "id": 103024,
+        "name": "ケロシの神秘屋",
+        "isTeam": true,
+        "isPremium": false
+      },
+      "source": "luogu"
+    },
+    {
+      "title": "【LGR-328-Div.1+2】洛谷 12 月月赛 V & FAOI Round 17：2026-2027 跨年赛",
+      "start": "2026-12-31T19:30:00.000Z",
+      "end": "2027-01-01T00:30:00.000Z",
+      "duration": 18000,
+      "id": 296481,
+      "luoguId": 296481,
+      "method": 4,
+      "visibility": 1,
+      "invitationCodeType": 1,
+      "rated": 3,
+      "squad": false,
+      "problemCount": 8,
+      "host": {
+        "id": 1000,
+        "name": "洛谷官方团队",
+        "isTeam": true,
+        "isPremium": true
+      },
+      "source": "luogu"
+    }
+  ]
+}
